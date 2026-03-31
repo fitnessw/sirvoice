@@ -5,6 +5,16 @@
         <link>https://github.com/lwang2-godaddy/sirvoice/releases</link>
         <description>SirVoice release notes and updates</description>
         <language>en</language>
-        <!-- Paste new <item> entries here from build-release.sh output -->
+        <item>
+            <title>SirVoice 1.0.0</title>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <enclosure
+                url="https://github.com/lwang2-godaddy/sirvoice/releases/download/v1.0.0/SirVoice-1.0.0.dmg"
+                length="16777216"
+                type="application/octet-stream"
+                sparkle:edSignature=""
+            />
+        </item>
     </channel>
 </rss>
